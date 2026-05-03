@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebLunix - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to WebLunix</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <section>
+    <p>We empower the future of web development with cutting-edge technologies and innovative solutions.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 WebLunix</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebLunix - Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function validateForm() {
+      const username = document.forms["signupForm"]["username"].value;
+      const email = document.forms["signupForm"]["email"].value;
+      const password = document.forms["signupForm"]["password"].value;
+
+      if (username === "" || email === "" || password === "") {
+        alert("All fields must be filled out!");
+        return false;
+      }
+      if (password.length < 6) {
+        alert("Password must be at least 6 characters long.");
+        return false;
+      }
+      alert("Sign‑up successful! (In real projects, this would save to a database.)");
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Sign Up for WebLunix</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <section>
+    <form name="signupForm" onsubmit="return validateForm()">
+      <label for="username">Username:</label><br>
+      <input type="text" id="username" name="username"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password"><br><br>
+
+      <input type="submit" value="Sign Up">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 WebLunix</p>
+  </footer>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebLunix - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact WebLunix</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <p>Email us at: <a href="mailto:info@weblunix.com">info@weblunix.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 WebLunix</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebLunix - About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>About WebLunix</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <p>WebLunix is dedicated to helping developers build modern, scalable, and innovative web applications.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 WebLunix</p>
+  </footer>
+</body>
+</html>
